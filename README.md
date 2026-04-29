@@ -1,5 +1,5 @@
-Автор: Камила Ордокова
-Ссылка: https://github.com/MLera67/Currency-Converter
+Автор: Тлизамова Элина  Дата: 29.04.2026
+Ссылка: https://github.com/Has07-07/Konvertor_Valut
 # Currency-Converter
 Пошаговая инструкция:
 1. Создайте интерфейс:
